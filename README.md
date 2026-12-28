@@ -16,6 +16,7 @@
 | 確認試樣代號與製程資料 | [試樣身分與 Crosswalk](docs/research/試樣身分與Crosswalk.md)、[製程確認與量測安排](docs/research/製程確認與量測安排.md) |
 | 找分析程式、計算結果與圖 | [分析慣例](data/analysis/README.md)、[分析腳本](data/analysis/)、[結果](data/results/)、[圖檔](data/figures/) |
 | 撰寫論文或整理引用 | [寫作準則](寫作準則.md)、[台科大論文格式](docs/reference/10_台科大論文格式_live.md)、[論文目錄](thesis/)、[BibTeX 書目](thesis/refs.bib) |
+| 編譯台科大論文模板 | [建置與檢查說明](thesis/README.md)、[編譯入口](main.tex)、[封面資料](thesis/config/metadata.tex) |
 | 查詢量測命名、換算與研究決策 | [決策紀錄](decisions/README.md) |
 | 換電腦、同步或設定環境 | [同步說明](docs/reference/sync/README.md) |
 | 了解代理協作規則 | [AGENTS.md](AGENTS.md) |
@@ -48,8 +49,14 @@ research/
 │  ├─ results/                  可由腳本重建的分析輸出
 │  └─ figures/
 │     └─ assets/                正式圖檔與繪圖素材
+├─ main.tex、Makefile           台科大論文模板入口與建置指令
+├─ tooling/                     模板的編譯工具與品質檢查
+├─ build/                       論文編譯暫存檔（本機）
 ├─ thesis/
-│  └─ refs.bib                  論文引用資料庫，正式章節按需建立
+│  ├─ config/、content/          論文設定、前置頁、章節與附錄
+│  ├─ template/、assets/         台科大版型、校徽、字型與表單
+│  ├─ refs.bib                  正式論文引用資料庫
+│  └─ out/                      論文交付檔（本機）
 ├─ out/                         Word、PDF 等交付成品（規劃）
 ├─ decisions/                   命名、換算及重要研究決策
 ├─ scripts/                     穩定的日常研究腳本
@@ -68,7 +75,7 @@ research/
 - 文獻 PDF 保留出版者原檔名並放入 `library/pdf/`；不公開分享。書目狀態集中維護於 `library/manifest.csv`。
 - 儀器輸出先原樣放入 `data/raw/`。不得覆寫原始檔；分析腳本、結果與圖分別放入對應目錄。
 - 研究方向與實驗安排只更新 `docs/research/碩論架構規劃書.md`。量測名稱、換算來源及重要取捨另記於 `decisions/`。
-- 正式論文章節放入 `thesis/`，交付用 Word／PDF 預計統一放入根目錄 `out/`。
+- 正式論文章節與書目放入 `thesis/`，論文交付用 Word／PDF 放入 `thesis/out/`。
 - `_legacy/` 僅供人工查閱，不主動讀取或改寫。
 
 ## 架構維護原則
