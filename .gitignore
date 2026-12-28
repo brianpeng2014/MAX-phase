@@ -6,6 +6,11 @@ data/results/*
 !data/results/.gitkeep
 thesis/out/*
 !thesis/out/.gitkeep
+/build/
+/thesis/assets/forms/*
+!/thesis/assets/forms/README.md
+/thesis/assets/fonts/*
+!/thesis/assets/fonts/README.md
 __pycache__/
 *.py[cod]
 .venv/
