@@ -6,5 +6,6 @@ pdf 保存原始文獻；manifest.csv 是狀態唯一來源；notes、text、scr
 
 - [第一批文獻閱讀排序](notes/Ti3SiC2_文獻閱讀排序.xlsx)：100 筆。
 - [第二批文獻閱讀排序](notes/Ti3SiC2_文獻排序_第二批.xlsx)：191 筆。
+- [選文索引](notes/選文/README.md)可按標籤查找單篇筆記、圖表用途與引用限制。
 
 Excel 為題名與摘要初篩的閱讀排序檢視，不取代 manifest.csv 的正式文獻狀態。

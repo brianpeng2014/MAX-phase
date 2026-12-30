@@ -11,6 +11,7 @@
 | 了解研究題目、現有分析方法與待補資料 | [研究側寫](研究側寫.md) |
 | 查看研究目標、實驗安排與論文章節 | [碩論架構規劃書](docs/research/碩論架構規劃書.md) |
 | 執行 ScienceDirect 檢索與文獻篩選 | [ScienceDirect 檢索策略](library/screening/ScienceDirect_檢索策略.md) |
+| 按標籤挑選文獻、查看圖表用途 | [選文索引](library/notes/選文/README.md) |
 | 管理文獻狀態、全文與閱讀筆記 | [文獻庫說明](library/README.md)、[文獻狀態表](library/manifest.csv)、[在庫文獻與筆記](library/在庫文獻與筆記.xlsx)、[文獻總表](library/文獻總表.xlsx) |
 | 尋找儀器原始檔、分析結果與圖表 | [研究數據索引](data/README.md) |
 | 確認試樣代號與製程資料 | [試樣身分與 Crosswalk](docs/research/試樣身分與Crosswalk.md)、[製程確認與量測安排](docs/research/製程確認與量測安排.md) |
@@ -38,6 +39,7 @@ research/
 │  ├─ 文獻總表.xlsx              含候選文獻的整體檢視（規劃）
 │  ├─ pdf/、html/               文獻原文
 │  ├─ notes/                    閱讀筆記與文獻整理／排序成果
+│  │  └─ 選文/                  標籤索引、單篇筆記與本機圖表
 │  ├─ text/                     逐頁文字快取與本機檢索索引
 │  ├─ screening/                檢索式、篩選與閱讀排序紀錄
 │  └─ eval/                     檢索測試題
