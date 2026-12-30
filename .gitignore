@@ -2,6 +2,7 @@ library/pdf/*
 !library/pdf/.gitkeep
 library/text/*
 !library/text/.gitkeep
+/library/notes/選文/*/圖表/
 data/results/*
 !data/results/.gitkeep
 thesis/out/*
